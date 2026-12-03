@@ -1,0 +1,5 @@
+"arm","fit","grp","n_groups","sd","sd_ci_low","sd_ci_high","median_or","median_or_ci_low","median_or_ci_high","odds_range_low","odds_range_high"
+"paired","main_labels","PATIENT_ID",990,0.798,0.742,0.864,2.141,2.029,2.281,0.209,4.78
+"paired","main_labels","event_key",367,0.578,0.512,0.654,1.735,1.63,1.865,0.322,3.102
+"paired","main_scores","PATIENT_ID",990,0.83,0.773,0.898,2.208,2.09,2.356,0.196,5.091
+"paired","main_scores","event_key",367,0.576,0.511,0.652,1.733,1.628,1.863,0.323,3.094

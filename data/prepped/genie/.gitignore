@@ -1,0 +1,4 @@
+# ignore this dir completely
+*
+# self-include
+!.gitignore

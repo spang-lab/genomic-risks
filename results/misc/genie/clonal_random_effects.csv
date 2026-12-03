@@ -1,0 +1,5 @@
+"arm","fit","grp","n_groups","sd","sd_ci_low","sd_ci_high","median_or","median_or_ci_low","median_or_ci_high","odds_range_low","odds_range_high"
+"clonal","main_labels","PATIENT_ID",2183,0.322,0.277,0.365,1.359,1.303,1.416,0.532,1.879
+"clonal","main_labels","event_key",250,0.581,0.515,0.66,1.741,1.634,1.876,0.32,3.125
+"clonal","main_scores","PATIENT_ID",2183,0.327,0.283,0.37,1.367,1.31,1.424,0.526,1.9
+"clonal","main_scores","event_key",250,0.563,0.498,0.64,1.711,1.608,1.841,0.332,3.015

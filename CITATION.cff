@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Use this metadata to cite the code"
+title: "A computational framework for identifying patients genomically predisposed to acquire specific actionable events"
+authors:
+  - family-names: "Loesch"
+    given-names: "Andreas"
+    orcid: "https://orcid.org/0009-0000-9100-2367"

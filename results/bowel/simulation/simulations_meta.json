@@ -1,0 +1,20 @@
+{
+    "subdir": "bowel",
+    "model": "results/bowel/training/theta_sym_1se.csv",
+    "events": "results/bowel/training/events.csv",
+    "n_obs": 4016,
+    "n_unique_states": 3814,
+    "n_events": 62,
+    "n_sims": 20000,
+    "n_rows": 80320000,
+    "seed": 1,
+    "subdir_order": [
+        "bowel",
+        "breast",
+        "lung",
+        "pancreas",
+        "prostate"
+    ],
+    "duplicate_states_reused": true,
+    "mhn_version": "1.2.3"
+}
